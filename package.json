@@ -2,7 +2,27 @@
   "name": "eternal-research-dashboard",
   "version": "1.0.0",
   "private": true,
-  "scripts": {"dev": "next dev", "build": "next build", "start": "next start", "lint": "eslint ."},
-  "dependencies": {"next": "15.5.9", "react": "19.1.1", "react-dom": "19.1.1", "plotly.js": "^3.1.0", "react-plotly.js": "^2.6.0"},
-  "devDependencies": {"@types/node": "^22.15.30", "@types/react": "^19.1.8", "@types/react-dom": "^19.1.7", "@types/plotly.js": "^2.33.5", "eslint": "^9.30.1", "eslint-config-next": "15.5.9", "typescript": "^5.8.3"}
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "next": "15.5.9",
+    "plotly.js": "^3.1.0",
+    "react": "19.1.1",
+    "react-dom": "19.1.1",
+    "react-plotly.js": "^2.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.30",
+    "@types/plotly.js": "^2.33.5",
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.7",
+    "@types/react-plotly.js": "^2.6.4",
+    "eslint": "^9.30.1",
+    "eslint-config-next": "15.5.9",
+    "typescript": "^5.8.3"
+  }
 }
