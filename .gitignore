@@ -1,0 +1,9 @@
+node_modules/
+.next/
+*.tsbuildinfo
+__pycache__/
+*.py[cod]
+.env*
+data/dashboard.json
+data/*.csv
+lstm_forecast.png
